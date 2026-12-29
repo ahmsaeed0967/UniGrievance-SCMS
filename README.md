@@ -17,7 +17,7 @@
 
 ![Demo of the student and admin flow](docs/demo.gif)
 
-[Watch the full demo video](docs/demo.mp4) (71 seconds). It was recorded with local sample data, not the live database.
+[Watch the full demo video](https://cdn.jsdelivr.net/gh/ahmsaeed0967/UniGrievance-SCMS@main/docs/demo.mp4) (71 seconds). It was recorded with local sample data, not the live database.
 
 ---
 
