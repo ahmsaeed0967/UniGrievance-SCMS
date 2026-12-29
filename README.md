@@ -13,6 +13,14 @@
 
 ---
 
+## 🎬 Demo
+
+![Demo of the student and admin flow](docs/demo.gif)
+
+[Watch the full demo video](docs/demo.mp4) (71 seconds). It was recorded with local sample data, not the live database.
+
+---
+
 ## 📖 Project Overview
 
 **SCMS (Student Complaint Management System)** is a single-page web application built for the *Fundamentals of Software Engineering (FSE)* course. It provides a structured, transparent channel for students to raise academic, financial, facility, or conduct-related complaints — and for administrators to manage them efficiently.
@@ -123,7 +131,7 @@ The app connects to Supabase using a public anon key, with the client initialize
 ```
 SCMS/
 │
-└── Implementation_Group16_CYB.html   ← Complete single-file application
+└── SCMS_Implementation.html   ← Complete single-file application
     ├── <head>
     │   ├── Tailwind CSS (CDN)
     │   └── <script type="module">
@@ -167,10 +175,11 @@ SCMS/
 
 ```bash
 # Step 1: Clone or download the project
-git clone https://github.com/your-repo/scms.git
+git clone https://github.com/ahmsaeed0967/UniGrievance-SCMS.git
+cd UniGrievance-SCMS
 
 # Step 2: Open the file directly in a browser — no build step needed
-open Implementation_Group16_CYB.html
+open SCMS_Implementation.html
 ```
 
 ### Supabase Configuration
